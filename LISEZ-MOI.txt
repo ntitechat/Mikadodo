@@ -1,0 +1,25 @@
+DOSSIER POUR LA CORRECTION DU PROBLEME DE SAUVEGARDE DE L'AGENDA
+
+Objectif :
+Corriger uniquement le problème suivant :
+Quand on ouvre un plat dans Agenda, qu'on change sa date et qu'on clique sur
+« Enregistrer », la date ne reste pas après actualisation de la page.
+
+IMPORTANT :
+Ce dossier est un modèle à compléter. Il ne contient pas le code de votre
+application et ne constitue pas encore une correction.
+
+A AJOUTER DANS code_application :
+- Le dossier complet du projet de l'application
+- Les fichiers de code de l'Agenda
+- Les fichiers qui gèrent l'enregistrement et le chargement des données
+- Le fichier de configuration du projet (par exemple package.json), s'il existe
+
+NE PAS AJOUTER :
+- Mots de passe
+- Clés API secrètes
+- Fichiers .env contenant des secrets
+- Données personnelles ou identifiants confidentiels
+
+Vous pouvez ensuite compresser ce dossier en ZIP et le transmettre.
+La sauvegarde de données déjà fournie est distincte du code de l'application.
