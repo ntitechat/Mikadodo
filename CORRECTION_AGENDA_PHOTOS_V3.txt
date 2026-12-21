@@ -1,0 +1,8 @@
+MIKADODO — CORRECTION CIBLÉE AGENDA / PHOTOS DES DATES LIMITES
+
+Dans Agenda, les photos référencées dans IndexedDB (références idb:) étaient ignorées par le rendu synchrone : photoSrc() ne pouvait afficher que les références déjà présentes dans le cache ou les fichiers de secours.
+
+Correction : les références photo des échéances de stock sont maintenant résolues de façon asynchrone via getPhoto(), avec recherche de la recette liée, puis de la photo du stock. Les photos disponibles sont affichées après chargement, en vue 7 jours et en vue Mois.
+
+Aucun autre comportement fonctionnel n'a été volontairement modifié.
+Fichier principal : index.html.
